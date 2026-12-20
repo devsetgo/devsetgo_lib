@@ -1,6 +1,10 @@
 name: Testing
 
 on:
+  # push to main too, so main has a run of its own (the README Tests badge reads it).
+  push:
+    branches:
+      - main
   pull_request:
   workflow_dispatch:
 
