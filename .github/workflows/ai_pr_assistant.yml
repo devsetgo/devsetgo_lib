@@ -17,7 +17,7 @@ jobs:
     # Dependabot PRs get a read-only GITHUB_TOKEN and no custom secrets on the
     # pull_request event, so OPENAI_API_KEY would be empty here. allowed_users
     # already excludes dependabot[bot] before any OpenAI call is made, but
-    # this guard makes that explicit rather than incidental (matches sonar.yaml).
+    # this guard makes that explicit rather than incidental.
     if: github.actor != 'dependabot[bot]'
 
     steps:
